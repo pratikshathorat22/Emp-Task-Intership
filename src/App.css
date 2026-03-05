@@ -36,3 +36,28 @@
     transform: rotate(360deg);
   }
 }
+
+/* Full Page Background */
+body {
+  background-color: #f4f6f9;
+}
+
+/* Main Content Center */
+.main-container {
+  width: 70%;
+  margin: 30px auto;
+}
+
+/* Form Card */
+.form-card {
+  width: 60%;
+  margin: auto;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* Small Button */
+.btn-compact {
+  font-size: 12px;
+  padding: 4px 10px;
+}
